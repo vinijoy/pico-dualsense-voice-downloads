@@ -1,4 +1,4 @@
-/*
+﻿/*
     WDL - resample.cpp
     Copyright (C) 2010 and later Cockos Incorporated
 
